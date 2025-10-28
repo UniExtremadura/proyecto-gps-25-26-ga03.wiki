@@ -31,7 +31,7 @@ Se han realizado las siguientes configuraciones sobre el proyecto en **Jira**:
 La mayoría de informes requiere que se inicie o termine un sprint, así que actualmente solo se puede mostrar el **diagrama de flujo acumulado**.  
 Este diagrama muestra el estado de todas las tareas a lo largo del tiempo, permitiendo analizar la evolución del trabajo.
 
-<img width="1662" height="476" alt="image" src="https://github.com/user-attachments/assets/5d3da441-8389-4702-915e-88e9081dffcc" />
+<img src="https://github.com/user-attachments/assets/5d3da441-8389-4702-915e-88e9081dffcc" width="100%" />
 
 ---
 
