@@ -28,21 +28,31 @@ El proyecto se ha gestionado mediante la siguiente estructura:
 
 # Configuración del entorno
 
-Se han realizado las siguientes configuraciones clave en el proyecto **Jira**:
+Se han realizado las siguientes configuraciones clave en el proyecto **Jira** para asegurar una correcta administración del proyecto y un flujo de trabajo eficiente:
 
-- **Acceso:** Los cuatro miembros del equipo tienen el rol de *administrador*, lo que permite una gestión comunitaria del proyecto.  
-- **Tipos de actividad:** Se han configurado como actividades *Épicas*, *Historias de Usuario (HU)* y *Subtareas*.  
-  - Se han añadido campos como *Estimación Original*, *Seguimiento del Tiempo* y *Prioridad* a las HU.  
-  - Se ha ajustado la estimación de *puntos de historia* a *tiempo estimado (en horas)*.  
-- **Informes:** Se han activado los *informes* en la sección de **Funciones** para el análisis del progreso del proyecto.
+- **Acceso**: Los cuatro miembros del equipo tienen el rol de *administrador*, lo que les permite gestionar de manera colaborativa las tareas y los sprints. Además, se habilitaron las configuraciones necesarias para realizar un seguimiento del tiempo y la carga de trabajo de cada miembro.
+  
+- **Tipos de actividad**: El proyecto está estructurado utilizando **Épicas**, **Historias de Usuario (HU)** y **Subtareas**:
+  - **Épicas**: Agrupan funcionalidades grandes que definen las metas del proyecto. Por ejemplo, una épica puede representar un módulo completo de la plataforma.
+  - **Historias de Usuario (HU)**: Son fragmentos más pequeños de las épicas, que describen las características desde el punto de vista del usuario. Cada HU tiene una estimación de tiempo y es asignada a un miembro del equipo.
+  - **Subtareas**: Dividen una HU en tareas específicas que pueden ser trabajadas de manera independiente por diferentes miembros del equipo.
+  
+- **Estimación de tiempo**: Se ha cambiado la estimación de **puntos de historia** a **tiempo estimado (en horas)**. Esto nos ha permitido tener una mejor visibilidad sobre el tiempo necesario para completar cada tarea, lo cual es útil para el cálculo de la carga de trabajo y la planificación de los sprints.
+
+- **Informes**: Se han activado los *informes* en la sección de **Funciones**, lo que permite generar reportes visuales sobre el estado de las tareas y el progreso del proyecto. Estos informes incluyen gráficos como el diagrama de flujo acumulado, el gráfico de barras y el gráfico de burndown.
+
 
 ---
 
 # Informes
 
-La mayoría de informes requieren que se inicie o termine un sprint, por lo que actualmente solo es posible mostrar el **diagrama de flujo acumulado**. Este diagrama refleja el estado de todas las tareas a lo largo del tiempo, permitiendo visualizar la evolución del trabajo.
+La mayoría de los informes en Jira requieren que se inicie o termine un sprint. Actualmente, el informe más relevante para el análisis del progreso del proyecto es el **diagrama de flujo acumulado**. Este informe visualiza el estado de todas las tareas a lo largo del tiempo, lo que permite al equipo identificar posibles cuellos de botella y áreas de mejora en el flujo de trabajo.
 
 <img src="https://github.com/user-attachments/assets/5d3da441-8389-4702-915e-88e9081dffcc" width="100%" />
+
+El **diagrama de flujo acumulado** muestra las tareas agrupadas por su estado (por hacer, en curso, hecho) y cómo han evolucionado con el tiempo. Permite identificar rápidamente si hay tareas estancadas o si el equipo está cumpliendo con los plazos estimados.
+
+Además, otros informes como el **gráfico de burndown** se utilizan para mostrar el trabajo pendiente de completar en función del tiempo, lo cual es esencial para predecir la capacidad de terminar las tareas dentro del sprint.
 
 ---
 
