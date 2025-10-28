@@ -1,4 +1,3 @@
-# Entrega 1 – Planificación del proyecto
 
 ## Índice
 - [Definición de la empresa de desarrollo software](#definición-de-la-empresa-de-desarrollo-software)
