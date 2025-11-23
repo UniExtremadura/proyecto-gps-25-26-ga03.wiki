@@ -49,7 +49,160 @@ A continuación se incluyen los informes generados en Jira. Al igual que en la e
 
 ## **Acta de reuniones**
 
+## ACTA DE REUNIÓN 1
+
+**Fecha:** 15/10/2025  
+**Proyecto:** UnderSounds  
+**Lugar:** Aula Novell  
+**Hora de inicio:** 9:30  
+**Hora de finalización:** 11:30  
+
+**Asistentes:**  
+- Javier Crespo  
+- Enrique Márquez  
+- Lucas González  
+- Jorge Carrasco  
+
+### Orden del día:
+1. Revisión de la entrega anterior.  
+2. Identificación de mejoras necesarias.  
+3. Planificación del Sprint 1.  
+
+### Desarrollo de la reunión:
+- Se revisó la entrega anterior del proyecto y se identificaron puntos a mejorar en organización, estimación y coordinación técnica.  
+- Se definió la estrategia del **Sprint 1**, centrado en la navegación principal, autenticación y estructura básica del sistema.  
+- Se analizaron dependencias críticas para evitar bloqueos (especialmente REQ-09, REQ-16 y REQ-21).  
+
+### Conclusiones y acuerdos:
+- La entrega anterior se valida para continuar la siguiente fase.  
+- Inicio oficial del Sprint 1.  
+- Organización de tareas iniciales en Jira.  
+
 ---
+
+## ACTA DE REUNIÓN 2
+
+**Fecha:** 22/10/2025  
+**Proyecto:** UnderSounds  
+**Lugar:** Aula Novell  
+**Hora de inicio:** 9:30  
+**Hora de finalización:** 11:30  
+
+**Asistentes:**  
+- Javier Crespo  
+- Enrique Márquez  
+- Lucas González  
+- Jorge Carrasco  
+
+### Orden del día:
+1. Sprint Review del Sprint 1.  
+2. Sprint Retrospective.  
+3. Planificación del Sprint 2.  
+
+### Desarrollo de la reunión:
+- Se validaron las funcionalidades completadas: navegación principal, login, registro, acceso a perfil y estructura base.  
+- La retrospectiva mostró necesidad de mejorar la sincronización de commits y la estimación de tiempo.  
+- Se planificó el **Sprint 2**, centrado en búsqueda, filtrado y primeras funcionalidades de reproducción.  
+
+### Conclusiones y acuerdos:
+- Sprint 1 completado correctamente.  
+- Se acordaron mejoras en la organización interna.  
+- Inicio del Sprint 2.  
+
+---
+
+## ACTA DE REUNIÓN 3
+
+**Fecha:** 29/10/2025  
+**Proyecto:** UnderSounds  
+**Lugar:** Aula Novell  
+**Hora de inicio:** 9:30  
+**Hora de finalización:** 11:30  
+
+**Asistentes:**  
+- Javier Crespo  
+- Enrique Márquez  
+- Lucas González  
+- Jorge Carrasco  
+
+### Orden del día:
+1. Sprint Review del Sprint 2.  
+2. Sprint Retrospective.  
+3. Planificación del Sprint 3.  
+
+### Desarrollo de la reunión:
+- Se validaron las funcionalidades completadas en Sprint 2: búsqueda y filtrado de artistas, canciones y merchandising.  
+- Se observó una mejora en coordinación y uso de Gitflow respecto al Sprint 1.  
+- Se planificó el **Sprint 3**, centrado en favoritos, estadísticas, perfil avanzado y flujo de compra.  
+
+### Conclusiones y acuerdos:
+- Sprint 2 completado satisfactoriamente.  
+- Dependencias revisadas para Sprint 3.  
+- Inicio del Sprint 3.  
+
+---
+
+## ACTA DE REUNIÓN 4
+
+**Fecha:** 05/11/2025  
+**Proyecto:** UnderSounds  
+**Lugar:** Aula Novell  
+**Hora de inicio:** 9:30  
+**Hora de finalización:** 11:30  
+
+**Asistentes:**  
+- Javier Crespo  
+- Enrique Márquez  
+- Lucas González  
+- Jorge Carrasco  
+
+### Orden del día:
+1. Sprint Review del Sprint 3.  
+2. Sprint Retrospective.  
+3. Revisión de tareas incompletas.  
+4. Propuesta de Sprint adicional.  
+
+### Desarrollo de la reunión:
+- Sprint 3 completó favoritos, recomendaciones, estadísticas y parte del flujo de pago.  
+- Varias tareas quedaron incompletas debido a su complejidad.  
+- Se identificó la necesidad de realizar un **Sprint 4 reducido** para finalizar el resto de requisitos.  
+
+### Conclusiones y acuerdos:
+- Sprint 3 completado parcialmente.  
+- Jira actualizado con tareas pendientes.  
+- Aprobado un Sprint adicional.  
+
+---
+
+## ACTA DE REUNIÓN 5
+
+**Fecha:** 12/11/2025  
+**Proyecto:** UnderSounds  
+**Lugar:** Aula Novell  
+**Hora de inicio:** 9:30  
+**Hora de finalización:** 11:30  
+
+**Asistentes:**  
+- Javier Crespo  
+- Enrique Márquez  
+- Lucas González  
+- Jorge Carrasco  
+
+### Orden del día:
+1. Sprint Review del Sprint 4.  
+2. Finalización de requisitos pendientes.  
+3. Validación final del sistema.  
+4. Preparación de documentación para entrega.  
+
+### Desarrollo de la reunión:
+- Sprint 4 permitió finalizar los requisitos pendientes del Sprint 3, especialmente flujo de pago, estadísticas y mejoras de estabilidad.  
+- Se validó el cumplimiento completo de todos los criterios de aceptación.  
+- Se asignaron las tareas finales de documentación.  
+
+### Conclusiones y acuerdos:
+- Sistema completado totalmente.  
+- Proyecto listo para la entrega final.  
+- No se programan más reuniones (cierre del proyecto).  
 
 **Información del proyecto en Jira**
 
