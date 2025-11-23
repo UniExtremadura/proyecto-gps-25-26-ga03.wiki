@@ -43,7 +43,8 @@ A continuación se incluyen los informes generados en Jira. Al igual que en la e
 
 ### Diagrama de flujo acumulado
 
-![image.png](attachment:89de4b2a-876e-4ccd-aae7-58e363a5e4d6:image.png)
+<img width="1604" height="559" alt="diagrama" src="https://github.com/user-attachments/assets/11a51762-2a14-4a98-b890-8d32a794c7ce" />
+
 
 ---
 
