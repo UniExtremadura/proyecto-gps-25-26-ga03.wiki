@@ -3,6 +3,8 @@
 
 ---
 
+# Introducción
+
 En este informe se documenta la **implementación del flujo de trabajo Gitflow** y la **configuración de la integración continua (CI)** en el proyecto *UnderSounds*.
 
 El objetivo principal ha sido enlazar el **entorno de gestión de tareas (Jira)** con el **repositorio Git** y el sistema de **CI/CD**, garantizando que cada requisito (Historia de Usuario / Caso de Uso) se implemente en una rama independiente y se integre de forma controlada en la rama principal.
