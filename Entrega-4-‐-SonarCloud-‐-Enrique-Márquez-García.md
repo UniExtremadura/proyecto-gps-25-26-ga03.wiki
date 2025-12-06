@@ -8,7 +8,7 @@
 
 Este cuarto trabajo práctico tiene como objetivo analizar la calidad del código usando SonarCloud, identificar problemas de mantenibilidad, corregirlos siguiendo el proceso de desarrollo de la asignatura y mostrar la evolución del estado del proyecto entre el análisis inicial y el final.
 
-El proyecto analizado es un fork individual del componente **Usuarios y Autorización**, desarrollado previamente en prácticas pasadas.
+El proyecto analizado es un fork individual del componente **Usuarios y Autorización**.
 
 ---
 
