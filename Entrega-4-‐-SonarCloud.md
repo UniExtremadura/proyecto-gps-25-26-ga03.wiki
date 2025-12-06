@@ -2,6 +2,9 @@
 
 ## Estadísticas
 
+Enlace a SonarCloud: https://sonarcloud.io/summary/new_code?id=JorgeCarrascoF_undersounds_GPS2025_GA03_estadisticas&branch=main
+Enlace al repositorio: https://github.com/JorgeCarrascoF/undersounds_GPS2025_GA03_estadisticas
+
 Jorge Carrasco se encargó de las incidencias del servicio de Estadísticas.
 
 El análisis inicial de SonarCloud reveló 144 incidencias:
