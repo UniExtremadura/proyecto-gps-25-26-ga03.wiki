@@ -71,10 +71,11 @@ Tipo: Bug
 Solución aplicada: se eliminó la duplicación de la propiedad en el archivo .css
 
 Código original:
+
 <img width="352" height="294" alt="Captura de pantalla 2025-12-07 022707" src="https://github.com/user-attachments/assets/e403e903-9a37-4878-be5f-d64c291d3642" />
 
-
 Código corregido:
+
 <img width="328" height="277" alt="Captura de pantalla 2025-12-07 022715" src="https://github.com/user-attachments/assets/6400d7b6-d6d1-4f30-93be-5bed234bca49" />
 
 Commit:
