@@ -22,8 +22,9 @@ El proyecto fue conectado a SonarCloud mediante GitHub Actions y se realizó un 
 Cada una de las issues corregidas se resolvió haciendo un commit independiente, siguiendo el proceso indicado en la asignatura y permitiendo trazar de forma clara la evolución del proyecto.
 
 ### Issue #1: 
-Severidad: Minor
-Tipo: Code Smell (Maintainability)
+* Severidad: Minor
+* Tipo: Code Smell (Maintainability)
+* Solución aplicada: se cambió el tipo del parseFloat a Number para que no haga la conversión global.
 
 Código Original
 <img width="877" height="189" alt="Captura de pantalla 2025-12-07 013233" src="https://github.com/user-attachments/assets/03587f80-c847-4790-8b5a-5d738df053d4" />
@@ -31,15 +32,14 @@ Código Original
 Código Corregido
 <img width="952" height="195" alt="Captura de pantalla 2025-12-07 013249" src="https://github.com/user-attachments/assets/fe6b998f-f163-46ed-abdf-1fbf3de2916b" />
 
-Cambios Realizados
-Se cambió el tipo del parseFloat a Number para que no haga la conversión global.
 Commit
 
 <img width="1250" height="50" alt="Captura de pantalla 2025-12-07 013908" src="https://github.com/user-attachments/assets/408cf396-6763-4639-874b-b78b9bcc0be8" />
 
 ### Issue #2: 
-Severidad: Minor
-Tipo: Code Smell (Maintainability)
+* Severidad: Minor
+* Tipo: Code Smell (Maintainability)
+* Solución aplicada: se utilizó la expresión "Boolean" en la función de filtrado para evitar redundancia.
 
 Código Original:
 <img width="843" height="35" alt="Captura de pantalla 2025-12-07 015723" src="https://github.com/user-attachments/assets/a5130215-f302-4b7e-b95c-cfe12a998728" />
@@ -51,14 +51,14 @@ Commit
 <img width="1255" height="45" alt="Captura de pantalla 2025-12-07 014843" src="https://github.com/user-attachments/assets/e4864ac9-be1d-4c36-a47f-819b1850fb5f" />
 
 ### Issue #3:
-Severidad: Minor
-Tipo: Code Smell 
-Solución aplicada:
-Se eliminaron los tres imports que no se estaban utlizando para nada. Por tanto, se resolvieron 3 incidencias del mismo tipo en el mismo archivo.
-### Código original:
+* Severidad: Minor
+* Tipo: Code Smell 
+* Solución aplicada: se eliminaron los tres imports que no se estaban utlizando para nada. Por tanto, se resolvieron 3 incidencias del mismo tipo en el mismo archivo.
+
+Código original:
 <img width="701" height="138" alt="Captura de pantalla 2025-12-07 232827" src="https://github.com/user-attachments/assets/b516d70e-2c1f-45ca-bfee-0ea63d44ddfe" />
 
-### Código corregido:
+Código corregido:
 <img width="690" height="93" alt="Captura de pantalla 2025-12-07 232919" src="https://github.com/user-attachments/assets/cd6e610f-7d30-476f-a836-37567d26f713" />
 
 Commit:
@@ -66,9 +66,9 @@ Commit:
 <img width="1253" height="70" alt="Captura de pantalla 2025-12-07 233010" src="https://github.com/user-attachments/assets/eed3703f-c364-4fa8-92b0-550ae09c0906" />
 
 ### Issue #4:
-Severidad: Major
-Tipo: Bug
-Solución aplicada: se eliminó la duplicación de la propiedad en el archivo .css
+* Severidad: Major
+* Tipo: Bug
+* Solución aplicada: se eliminó la duplicación de la propiedad en el archivo .css
 
 Código original:
 
@@ -83,9 +83,9 @@ Commit:
 <img width="1247" height="71" alt="image" src="https://github.com/user-attachments/assets/720cb2aa-5dd1-4fcf-ae95-5ec385ae2d79" />
 
 ### Issue #5:
-Severidad: Major
-Tipo: Code Smell
-Solución aplicada: se definieron los servicios inyectados en el constructor como readonly (los hace invariables)
+* Severidad: Major
+* Tipo: Code Smell
+* Solución aplicada: se definieron los servicios inyectados en el constructor como readonly (los hace invariables)
 
 Código original:
 
