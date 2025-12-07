@@ -73,6 +73,9 @@ response = self.client.open(
 551a19c - fix: corregir parámetro userId en test_me_follows_user_id_delete
 ```
 
+### Enlace al commit:
+https://github.com/EnriqueSCJ/undersounds_GPS2025_GA03_usuarios_y_autorizacion/commit/551a19c
+
 ---
 
 ## Issue #2: Cognitive Complexity demasiado alta en artists_get
@@ -127,6 +130,9 @@ def artists_get(page=None, page_size=None, q=None, sort_by=None, sort_order=None
 46757b7 - refactor: reducir complejidad cognitiva de artists_get de 22 a 15
 ```
 
+### Enlace al commit:
+https://github.com/EnriqueSCJ/undersounds_GPS2025_GA03_usuarios_y_autorizacion/commit/46757b7 
+
 ---
 
 ## Issue #3: Convención de nombres para función check_bearerAuth
@@ -150,6 +156,9 @@ Se renombró:
 ```
 1efc7f8 - refactor: renombrar check_bearerAuth a check_bearer_auth
 ```
+
+### Enlace al commit:
+https://github.com/EnriqueSCJ/undersounds_GPS2025_GA03_usuarios_y_autorizacion/commit/1efc7f8 
 
 ---
 
@@ -177,6 +186,9 @@ y se actualizaron:
 bb12dfb - refactor: renombrar CORS a cors para cumplir convención de nombres
 ```
 
+### Enlace al commit:
+https://github.com/EnriqueSCJ/undersounds_GPS2025_GA03_usuarios_y_autorizacion/commit/bb12dfb 
+
 ---
 
 ## Issue #5: Convención de nombres para parámetro userId
@@ -192,6 +204,9 @@ bb12dfb - refactor: renombrar CORS a cors para cumplir convención de nombres
 ```
 14919e7 - refactor: renombrar parámetro userId a user_id_param en _build_filters
 ```
+
+### Enlace al commit:
+https://github.com/EnriqueSCJ/undersounds_GPS2025_GA03_usuarios_y_autorizacion/commit/14919e7 
 
 ---
 
@@ -209,6 +224,9 @@ bb12dfb - refactor: renombrar CORS a cors para cumplir convención de nombres
 64eeef9 - refactor: renombrar parámetro sortBy a sort_by_param en _get_order_clause
 ```
 
+### Enlace al commit:
+https://github.com/EnriqueSCJ/undersounds_GPS2025_GA03_usuarios_y_autorizacion/commit/64eeef9 
+
 ---
 
 ## Issue #7: Convención de nombres para parámetro sortOrder
@@ -224,6 +242,9 @@ bb12dfb - refactor: renombrar CORS a cors para cumplir convención de nombres
 ```
 2599c8f - refactor: renombrar parámetro sortOrder a sort_order_param en _get_order_clause
 ```
+
+### Enlace al commit:
+https://github.com/EnriqueSCJ/undersounds_GPS2025_GA03_usuarios_y_autorizacion/commit/2599c8f 
 
 ---
 
