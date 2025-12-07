@@ -50,7 +50,16 @@ Código corregido:
 Commit
 <img width="1255" height="45" alt="Captura de pantalla 2025-12-07 014843" src="https://github.com/user-attachments/assets/e4864ac9-be1d-4c36-a47f-819b1850fb5f" />
 
+### Issue #3:
+### Severidad: Minor
+### Tipo: Code Smell 
+Solución aplicada:
+Se eliminaron los tres imports que no se estaban utlizando para nada.
+### Código original:
+<img width="701" height="138" alt="Captura de pantalla 2025-12-07 232827" src="https://github.com/user-attachments/assets/b516d70e-2c1f-45ca-bfee-0ea63d44ddfe" />
 
+### Código corregido:
+<img width="690" height="93" alt="Captura de pantalla 2025-12-07 232919" src="https://github.com/user-attachments/assets/cd6e610f-7d30-476f-a836-37567d26f713" />
 
 # 4. Evolución del Proyecto en SonarCloud
 Tras aplicar todas las correcciones, se realizó un nuevo análisis en SonarCloud. En el apartado Activity del proyecto puede verse la considerable disminución del número total de issues y la mejora general de la calidad del código.
