@@ -13,7 +13,7 @@ El análisis incluyó métricas clave como **Maintainability**, **Reliability** 
 
 ## 2. Repositorios
 
-- **Repositorio GitHub (fork):** (añadir enlace a tu repositorio)
+- **Repositorio GitHub (fork):** https://github.com/javiercresp/undersounds_GPS2025_GA03_contenido_P4.git
 
 - **Proyecto SonarCloud:** https://sonarcloud.io/project/overview?id=javiercresp_undersounds_GPS2025_GA03_contenido_P4
 
@@ -56,7 +56,7 @@ El proyecto utilizaba funciones globales antiguas para conversión numérica. So
 Se reemplazaron las llamadas globales por versiones más apropiadas, eliminando las advertencias y mejorando la claridad del código.
 
 ### Commit
-(Añadir identificador del commit que resolvió esta issue)
+[fix: SONAR RULE, sustituir parseInt por Number.parseInt para cumplir la regla de SonarCloud](https://github.com/javiercresp/undersounds_GPS2025_GA03_contenido_P4/commit/1a7307d65d1268d5a6a43fe828a6a7f5b704de3b)
 
 ---
 
