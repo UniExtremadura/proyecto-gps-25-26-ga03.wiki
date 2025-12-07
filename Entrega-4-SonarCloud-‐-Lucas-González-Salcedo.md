@@ -26,10 +26,10 @@ Cada una de las issues corregidas se resolvió haciendo un commit independiente,
 * Tipo: Code Smell (Maintainability)
 * Solución aplicada: se cambió el tipo del parseFloat a Number para que no haga la conversión global.
 
-Código Original
+* Código Original
 <img width="877" height="189" alt="Captura de pantalla 2025-12-07 013233" src="https://github.com/user-attachments/assets/03587f80-c847-4790-8b5a-5d738df053d4" />
 
-Código Corregido
+* Código Corregido
 <img width="952" height="195" alt="Captura de pantalla 2025-12-07 013249" src="https://github.com/user-attachments/assets/fe6b998f-f163-46ed-abdf-1fbf3de2916b" />
 
 Commit
