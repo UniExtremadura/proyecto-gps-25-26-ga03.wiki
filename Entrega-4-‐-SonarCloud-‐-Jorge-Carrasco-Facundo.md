@@ -19,6 +19,8 @@ El análisis inicial de SonarCloud reveló 144 incidencias:
 La mayoría de las incidencias correspondían a code smells, principalmente por importar librerías sin utilizar u obsoletas.
 Una pequeña parte de las incidencias eran de seguridad, provocadas por utilizar parámetros proporcionados por el usuario sin sanear para eliminar el contenido malicioso.
 
+# Análisis final
+
 Se han logrado arreglar 130 incidencias. Se mantienen otras 28 (incluyendo algunas nuevas respecto al análisis inicial) asociadas a librerías obsoletas generadas por Swagger Generator, así que se han mantenido para evitar problemas de compilación. Aun así, no se han marcado como Aceptadas, para tratarlas en un futuro:
 
 ![SonarCloudFinal](https://github.com/user-attachments/assets/1f550e8d-5d24-4625-ac7f-feb7d8756d0b)
