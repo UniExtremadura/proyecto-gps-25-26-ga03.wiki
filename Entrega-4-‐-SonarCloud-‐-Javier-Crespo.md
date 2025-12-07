@@ -72,7 +72,7 @@ SonarCloud detectaba validaciones numéricas potencialmente confusas, ya que pod
 Se actualizaron las comprobaciones para mejorar la fiabilidad de estas validaciones y eliminar las incidencias relacionadas.
 
 ### Commit
-(Añadir identificador del commit que resolvió esta issue)
+[fix: SONAR RULE, sustituir isNaN por Number.isNaN para mejorar fiabilidad según SonarCloud](https://github.com/javiercresp/undersounds_GPS2025_GA03_contenido_P4/commit/b988f16e0861b79a6a48abbaa657c6da145e2c83)
 
 ---
 
@@ -88,7 +88,7 @@ El uso de `var` afectaba a la claridad y seguridad del código, ya que no respet
 Se actualizaron todas las declaraciones relevantes, reduciendo la **deuda técnica** y mejorando la legibilidad.
 
 ### Commit
-(Añadir identificador del commit que resolvió esta issue)
+[fix: SONAR RULE, eliminar duplicación de paginación en CommentsService](https://github.com/javiercresp/undersounds_GPS2025_GA03_contenido_P4/commit/0cd741f82940c64b6fc5e42038697ec91b78cd4a)
 
 ---
 
@@ -104,7 +104,7 @@ Una función del servicio de productos superaba el límite de complejidad permit
 Se reorganizó la función dividiéndola en **unidades más pequeñas y claras**, reduciendo su complejidad cognitiva al nivel permitido y facilitando su mantenimiento.
 
 ### Commit
-(Añadir identificador del commit que resolvió esta issue)
+[fix: SONAR RULE, sustituir var por const/let para mejorar mantenibilidad según SonarCloud](https://github.com/javiercresp/undersounds_GPS2025_GA03_contenido_P4/commit/f6fa35c010f8562a1045641eb586578262a53d69)
 
 ---
 
@@ -120,7 +120,7 @@ SonarCloud detectó repetición de lógica en distintos *endpoints* del servicio
 Se extrajo la lógica común a una **función auxiliar**, reduciendo duplicaciones internas y mejorando la estructura general del módulo.
 
 ### Commit
-(Añadir identificador del commit que resolvió esta issue)
+[fix: SONAR, reducir la complejidad cognitiva de merchMerchIdPATCH según SonarCloud](https://github.com/javiercresp/undersounds_GPS2025_GA03_contenido_P4/commit/8276cfe0d14d9ab4a9f5d22fd583a5687bafa9d3)
 
 ---
 
