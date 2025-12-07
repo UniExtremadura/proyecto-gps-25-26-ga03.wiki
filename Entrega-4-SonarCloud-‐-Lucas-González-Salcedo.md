@@ -51,15 +51,53 @@ Commit
 <img width="1255" height="45" alt="Captura de pantalla 2025-12-07 014843" src="https://github.com/user-attachments/assets/e4864ac9-be1d-4c36-a47f-819b1850fb5f" />
 
 ### Issue #3:
-### Severidad: Minor
-### Tipo: Code Smell 
+Severidad: Minor
+Tipo: Code Smell 
 Solución aplicada:
-Se eliminaron los tres imports que no se estaban utlizando para nada.
+Se eliminaron los tres imports que no se estaban utlizando para nada. Por tanto, se resolvieron 3 incidencias del mismo tipo en el mismo archivo.
 ### Código original:
 <img width="701" height="138" alt="Captura de pantalla 2025-12-07 232827" src="https://github.com/user-attachments/assets/b516d70e-2c1f-45ca-bfee-0ea63d44ddfe" />
 
 ### Código corregido:
 <img width="690" height="93" alt="Captura de pantalla 2025-12-07 232919" src="https://github.com/user-attachments/assets/cd6e610f-7d30-476f-a836-37567d26f713" />
+
+Commit:
+
+<img width="1253" height="70" alt="Captura de pantalla 2025-12-07 233010" src="https://github.com/user-attachments/assets/eed3703f-c364-4fa8-92b0-550ae09c0906" />
+
+### Issue #4:
+Severidad: Major
+Tipo: Bug
+Solución aplicada: se eliminó la duplicación de la propiedad en el archivo .css
+
+Código original:
+<img width="352" height="294" alt="Captura de pantalla 2025-12-07 022707" src="https://github.com/user-attachments/assets/e403e903-9a37-4878-be5f-d64c291d3642" />
+
+
+Código corregido:
+<img width="328" height="277" alt="Captura de pantalla 2025-12-07 022715" src="https://github.com/user-attachments/assets/6400d7b6-d6d1-4f30-93be-5bed234bca49" />
+
+Commit:
+
+<img width="1247" height="71" alt="image" src="https://github.com/user-attachments/assets/720cb2aa-5dd1-4fcf-ae95-5ec385ae2d79" />
+
+### Issue #5:
+Severidad: Major
+Tipo: Code Smell
+Solución aplicada: se definieron los servicios inyectados en el constructor como readonly (los hace invariables)
+
+Código original:
+
+<img width="670" height="34" alt="Captura de pantalla 2025-12-07 234037" src="https://github.com/user-attachments/assets/d0c5d4fc-d491-4724-95b4-df293fa1c537" />
+
+
+Código corregido:
+
+<img width="851" height="33" alt="Captura de pantalla 2025-12-07 234028" src="https://github.com/user-attachments/assets/1d37fd47-db25-4dbf-9214-ff581800ed60" />
+
+Commit:
+
+<img width="1246" height="70" alt="image" src="https://github.com/user-attachments/assets/1f8f8d59-5ce1-4699-84a1-3aa399826378" />
 
 # 4. Evolución del Proyecto en SonarCloud
 Tras aplicar todas las correcciones, se realizó un nuevo análisis en SonarCloud. En el apartado Activity del proyecto puede verse la considerable disminución del número total de issues y la mejora general de la calidad del código.
