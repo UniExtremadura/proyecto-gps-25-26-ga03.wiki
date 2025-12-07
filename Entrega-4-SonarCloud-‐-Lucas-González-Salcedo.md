@@ -102,9 +102,21 @@ Commit:
 
 # 4. Evolución del Proyecto en SonarCloud
 Tras aplicar todas las correcciones, se realizó un nuevo análisis en SonarCloud. En el apartado Activity del proyecto puede verse la considerable disminución del número total de issues y la mejora general de la calidad del código.
+Cada corrección fue validada mediante un nuevo análisis en SonarCloud, lo que permitió observar una reducción progresiva del número de incidencias y una mejora en los indicadores de calidad. En la sección Activity del proyecto puede observarse esta evolución:
+
 <img width="804" height="728" alt="Captura de pantalla 2025-12-07 234637" src="https://github.com/user-attachments/assets/6d6e961c-8557-40de-b9ff-039515d5de8f" />
 
 
 # 5. Conclusiones
-El análisis en SonarCloud ha permitido detectar y corregir tanto errores funcionales como problemas de calidad interna del código.
-El resultado final es un proyecto con una calidad mejorada y una deuda técnica reducida.
+
+El uso de SonarCloud ha sido clave para identificar problemas de calidad interna y guiar la corrección de los mismos. Entre los logros más relevantes de esta práctica se encuentran:
+
+* Corrección de convenciones de nombres y parámetros para mejorar la legibilidad.
+
+* Eliminación de advertencias de TypeScript mediante el uso de readonly en servicios inyectados.
+
+* Configuración adecuada del pipeline para que SonarCloud registre la cobertura de tests.
+
+* Disminución del número total de issues del proyecto.
+
+En conclusión, el proyecto alcanzó un estado de mayor mantenibilidad y claridad, cumpliendo con los objetivos de la asignatura y demostrando la utilidad de integrar herramientas de análisis de código con el flujo de trabajo.
