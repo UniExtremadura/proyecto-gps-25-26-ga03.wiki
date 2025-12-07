@@ -1,150 +1,155 @@
-Trabajo Práctico 4 – Evaluación de Calidad con SonarCloud
+# Trabajo Práctico 4 – Evaluación de Calidad con SonarCloud
+**Gestión de Proyectos Software** **Nombre:** Javier Crespo Gómez
 
-Gestión de Proyectos Software
-Nombre: Javier Crespo Gómez
+---
 
-1. Introducción
+## 1. Introducción
 
-El objetivo de este trabajo práctico fue analizar la calidad del código del proyecto utilizando SonarCloud, identificar las incidencias más relevantes y aplicar correcciones siguiendo las prácticas de desarrollo indicadas en la asignatura.
+El objetivo de este trabajo práctico fue analizar la **calidad del código** del proyecto utilizando **SonarCloud**, identificar las incidencias más relevantes y aplicar correcciones siguiendo las prácticas de desarrollo indicadas en la asignatura.
 
-El análisis incluyó métricas clave como Maintainability, Reliability y Duplications, y se realizó una comparación entre el estado inicial y final del proyecto tras la resolución de las issues seleccionadas.
+El análisis incluyó métricas clave como **Maintainability**, **Reliability** y **Duplications**, y se realizó una comparación entre el estado inicial y final del proyecto tras la resolución de las *issues* seleccionadas.
 
-2. Repositorios
+---
 
-Repositorio GitHub (fork):
-(añadir enlace a tu repositorio)
+## 2. Repositorios
 
-Proyecto SonarCloud:
-(añadir enlace a tu análisis de SonarCloud)
+- **Repositorio GitHub (fork):** (añadir enlace a tu repositorio)
 
-3. Primer Análisis en SonarCloud
+- **Proyecto SonarCloud:** (añadir enlace a tu análisis de SonarCloud)
 
-Antes de aplicar ninguna corrección, se ejecutó un primer análisis automático mediante GitHub Actions.
+---
 
-Los resultados iniciales del análisis fueron los siguientes:
+## 3. Primer Análisis en SonarCloud
 
-Reliability: 23 issues
+Antes de aplicar ninguna corrección, se ejecutó un primer análisis automático mediante GitHub Actions. Los resultados iniciales del análisis fueron los siguientes:
 
-Maintainability: 227 issues
+| Métrica | Valor Inicial |
+| :--- | :--- |
+| **Reliability** | 23 issues |
+| **Maintainability** | 227 issues |
+| **Duplications** | 12.1% |
+| **Security** | 0 issues |
+| **Security Hotspots** | 5 |
+| **Coverage** | 0% (no requerido en esta práctica) |
 
-Duplications: 12.1%
+Este análisis inicial sirve como **referencia** para evaluar la mejora obtenida tras aplicar los cambios.
 
-Security: 0 issues
+---
 
-Security Hotspots: 5
+# Issues Resueltas – SonarCloud
 
-Coverage: 0% (no requerido en esta práctica)
+Durante el proceso se seleccionaron incidencias de distintos tipos para cubrir diferentes dimensiones de calidad del software. Todas ellas fueron corregidas con **commits independientes**, facilitando la trazabilidad y el seguimiento de cada cambio.
 
-Este análisis inicial sirve como referencia para evaluar la mejora obtenida tras aplicar los cambios.
+A continuación se describen las *issues* resueltas, junto con su justificación y el efecto de la corrección en el proyecto.
 
-Issues Resueltas – SonarCloud
+---
 
-Durante el proceso se seleccionaron incidencias de distintos tipos para cubrir diferentes dimensiones de calidad del software. Todas ellas fueron corregidas con commits independientes, facilitando la trazabilidad y el seguimiento de cada cambio.
+## Issue #1: Uso de funciones globales no recomendadas (parseInt)
 
-A continuación se describen las issues resueltas, junto con su justificación y el efecto de la corrección en el proyecto.
+**Severidad:** Low  
+**Tipo:** Code Smell (Maintainability)
 
-Issue #1: Uso de funciones globales no recomendadas (parseInt)
-
-Severidad: Low
-Tipo: Maintainability (Code Smell)
-
-Descripción del problema
-
+### Descripción del Problema
 El proyecto utilizaba funciones globales antiguas para conversión numérica. SonarCloud recomendaba sustituirlas por alternativas modernas.
 
-Solución aplicada
-
+### Solución Aplicada
 Se reemplazaron las llamadas globales por versiones más apropiadas, eliminando las advertencias y mejorando la claridad del código.
 
-Issue #2: Uso incorrecto de isNaN en validaciones numéricas
+### Commit
+(Añadir identificador del commit que resolvió esta issue)
 
-Severidad: Low
-Tipo: Reliability
+---
 
-Descripción del problema
+## Issue #2: Uso incorrecto de isNaN en validaciones numéricas
 
+**Severidad:** Low  
+**Tipo:** Bug (Reliability)
+
+### Descripción del Problema
 SonarCloud detectaba validaciones numéricas potencialmente confusas, ya que podían producir resultados inesperados.
 
-Solución aplicada
-
+### Solución Aplicada
 Se actualizaron las comprobaciones para mejorar la fiabilidad de estas validaciones y eliminar las incidencias relacionadas.
 
-Issue #3: Uso de var en lugar de let / const
+### Commit
+(Añadir identificador del commit que resolvió esta issue)
 
-Severidad: High
-Tipo: Maintainability
+---
 
-Descripción del problema
+## Issue #3: Uso de var en lugar de let / const
 
-El uso de var afectaba a la claridad y seguridad del código, ya que no respetaba el ámbito de bloque.
+**Severidad:** High  
+**Tipo:** Code Smell (Maintainability)
 
-Solución aplicada
+### Descripción del Problema
+El uso de `var` afectaba a la claridad y seguridad del código, ya que no respetaba el ámbito de bloque.
 
-Se actualizaron todas las declaraciones relevantes, reduciendo la deuda técnica y mejorando la legibilidad.
+### Solución Aplicada
+Se actualizaron todas las declaraciones relevantes, reduciendo la **deuda técnica** y mejorando la legibilidad.
 
-Issue #4: Complejidad cognitiva demasiado alta en una función
+### Commit
+(Añadir identificador del commit que resolvió esta issue)
 
-Severidad: High
-Tipo: Maintainability (Cognitive Complexity)
+---
 
-Descripción del problema
+## Issue #4: Complejidad cognitiva demasiado alta en una función
 
-Una función del servicio de productos superaba el límite de complejidad permitido por SonarCloud.
+**Severidad:** High  
+**Tipo:** Code Smell (Maintainability / Cognitive Complexity)
 
-Solución aplicada
+### Descripción del Problema
+Una función del servicio de productos superaba el límite de complejidad permitido por SonarCloud, dificultando su comprensión y mantenimiento.
 
-Se reorganizó la función dividiéndola en unidades más pequeñas y claras, reduciendo su complejidad cognitiva al nivel permitido y facilitando su mantenimiento.
+### Solución Aplicada
+Se reorganizó la función dividiéndola en **unidades más pequeñas y claras**, reduciendo su complejidad cognitiva al nivel permitido y facilitando su mantenimiento.
 
-Issue #5: Código duplicado en el servicio de comentarios
+### Commit
+(Añadir identificador del commit que resolvió esta issue)
 
-Severidad: Medium
-Tipo: Maintainability (Duplications)
+---
 
-Descripción del problema
+## Issue #5: Código duplicado en el servicio de comentarios
 
-SonarCloud detectó repetición de lógica en distintos endpoints del servicio de comentarios.
+**Severidad:** Medium  
+**Tipo:** Code Smell (Maintainability / Duplications)
 
-Solución aplicada
+### Descripción del Problema
+SonarCloud detectó repetición de lógica en distintos *endpoints* del servicio de comentarios.
 
-Se extrajo la lógica común a una función auxiliar, reduciendo duplicaciones internas y mejorando la estructura general del módulo.
+### Solución Aplicada
+Se extrajo la lógica común a una **función auxiliar**, reduciendo duplicaciones internas y mejorando la estructura general del módulo.
 
-4. Evolución del Proyecto en SonarCloud
+### Commit
+(Añadir identificador del commit que resolvió esta issue)
+
+---
+
+## 4. Evolución del Proyecto en SonarCloud
 
 Una vez aplicadas todas las correcciones, se realizó un segundo análisis en SonarCloud para verificar la mejora del proyecto.
 
-🔎 Situación inicial
+| Métrica | Situación Inicial | Situación Final | Mejora |
+| :--- | :--- | :--- | :--- |
+| **Reliability** | 23 issues | **12 issues** | Reducción de 11 |
+| **Maintainability** | 227 issues | **177 issues** | Reducción de 50 |
+| **Duplications** | 12.1% | **12.2%** | Variación mínima |
 
-Reliability: 23 issues
+A pesar de que el porcentaje de duplicación apenas varió (12.1% a 12.2%), sí se **redujo la duplicación interna** en servicios clave como el de comentarios, tal como se documentó en la corrección de la *Issue #5*.
 
-Maintainability: 227 issues
+La disminución global de incidencias demuestra una **mejora significativa** en la calidad del código, especialmente en **Maintainability** y **Reliability**.
 
-Duplications: 12.1%
+---
 
-🔎 Situación final
-
-Reliability: 12 issues
-
-Maintainability: 177 issues
-
-Duplications: 12.2%
-
-A pesar de que el porcentaje de duplicación apenas varió, sí se redujo la duplicación interna en servicios clave.
-La disminución global de incidencias demuestra una mejora significativa en la calidad del código.
-
-5. Conclusiones
+## 5. Conclusiones
 
 El uso de SonarCloud permitió identificar problemas relevantes de calidad en el proyecto, algunos de ellos difíciles de detectar manualmente.
 
 Durante el desarrollo de esta práctica se consiguió:
 
-Reducir de forma significativa los problemas de Maintainability y Reliability.
-
-Refactorizar funciones con alta complejidad cognitiva.
-
-Reducir duplicaciones en módulos clave.
-
-Mejorar la claridad y consistencia del código.
-
-Mantener una trazabilidad clara mediante commits específicos por issue.
+* Reducir de forma significativa los problemas de **Maintainability** y **Reliability**.
+* Refactorizar funciones con alta **complejidad cognitiva**.
+* Reducir duplicaciones en módulos clave.
+* Mejorar la claridad y consistencia del código.
+* Mantener una **trazabilidad clara** mediante *commits* específicos por *issue*.
 
 El resultado final es un proyecto con una calidad interna superior y una deuda técnica menor, cumpliendo los objetivos establecidos para este trabajo práctico.
