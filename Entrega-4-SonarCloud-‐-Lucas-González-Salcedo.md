@@ -3,7 +3,7 @@
 Nombre: Lucas González Salcedo
 
 # 1. Introducción
-Este cuarto trabajo práctico tiene como objetivo analizar la calidad del código usando SonarCloud, identificar problemas de mantenibilidad y corregirlos siguiendo el proceso de desarrollo de la asignatura. El proyecto analizado es un fork individual del componente Frontend.
+Esta práctica se centra en la evaluación de la calidad del código mediante la integración de SonarCloud en nuestro proeycto. El objetivo principal es detectar incidencias relacionadas con mantenibilidad, estilo y posibles errores, aplicar las correcciones siguiendo las pautas de la asignatura y documentar la evolución del proceso. El proyecto analizado corresponde a un fork del componente Frontend, sobre el cual se realizaron los análisis iniciales y posteriores tras las modificaciones.
 
 # 2. Repositorios
 Repositorio GitHub del fork:
@@ -100,8 +100,9 @@ Cada una de las issues corregidas se resolvió haciendo un commit independiente,
 <img width="1246" height="70" alt="image" src="https://github.com/user-attachments/assets/1f8f8d59-5ce1-4699-84a1-3aa399826378" />
 
 # 4. Evolución del Proyecto en SonarCloud
-Tras aplicar todas las correcciones, se realizó un nuevo análisis en SonarCloud. En el apartado Activity del proyecto puede verse la considerable disminución del número total de issues y la mejora general de la calidad del código.
-Cada corrección fue validada mediante un nuevo análisis en SonarCloud, lo que permitió observar una reducción progresiva del número de incidencias y una mejora en los indicadores de calidad. En la sección Activity del proyecto puede observarse esta evolución:
+Una vez realizadas las correcciones, se ejecutaron nuevos análisis en SonarCloud que reflejaron una mejora en los indicadores de calidad. El número de issues y la deuda técnica se redujeron de forma notable.
+
+La evolución puede observarse en el historial del proyecto dentro del apartado Activity, donde se aprecia cómo cada commit asociado a una corrección contribuyó a disminuir progresivamente las incidencias. Además de la reducción cuantitativa, se logró una mayor consistencia en la base de código, con funciones más simples, dependencias inyectadas correctamente definidas y eliminación de redundancias. En conjunto, el proyecto pasó de un estado inicial con múltiples advertencias a una versión más estable y alineada con las buenas prácticas de desarrollo. En la imagen siguiente puede verse como el número de issues disminuyó:
 
 <img width="804" height="728" alt="Captura de pantalla 2025-12-07 234637" src="https://github.com/user-attachments/assets/6d6e961c-8557-40de-b9ff-039515d5de8f" />
 
