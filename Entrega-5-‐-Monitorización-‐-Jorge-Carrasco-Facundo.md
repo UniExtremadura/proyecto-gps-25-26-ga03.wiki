@@ -52,5 +52,5 @@ Además, Sentry permite configurar alertas para recibir notificaciones por corre
 
 ## Conclusiones
 
-La inclusión de las herramientas Grafana Cloud y Sentry en el proyeco permiten un monitoreo integral de la estabilidad y eficiencia del proyecto.
+La inclusión de las herramientas Grafana Cloud y Sentry en el proyecto permiten un monitoreo integral de la estabilidad y eficiencia del proyecto.
 
