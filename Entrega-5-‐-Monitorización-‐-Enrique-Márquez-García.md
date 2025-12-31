@@ -27,7 +27,7 @@ Para la recogida y envío de métricas se ha utilizado Grafana Alloy, instalado 
 
 Una vez configurado Alloy, se verificó en Grafana Cloud (sección Explore) que las métricas llegaban correctamente, comprobando que el servicio aparecía activo (`up = 1`) y que el job asignado era `prometheus.scrape.usuarios_service`.
 
-<img width="1534" height="866" alt="image" src="https://github.com/user-attachments/assets/b4dc3e89-ab3a-491f-93fa-77fc0f2111d2" />
+![Verificación de métricas en Explore con up = 1](https://github.com/user-attachments/assets/b4dc3e89-ab3a-491f-93fa-77fc0f2111d2)
 
 ## 4. Dashboard de Grafana Cloud
 
@@ -37,12 +37,12 @@ Se ha creado un dashboard específico para esta práctica con las siguientes car
 - **Rango temporal utilizado:** Last 24 hours
 - **Dashboard público:** Sí
 
-El dashboard ha sido publicado para permitir su visualización sin autenticación, cumpliendo con los requisitos del enunciado.
+El dashboard ha sido publicado para permitir su visualización sin autenticación, como se requiere en el enunciado.
 
 **URL pública del dashboard:**
 https://emgbb16.grafana.net/public-dashboards/9a2ffa5b4bbe4ff893f7e42a69e90be4
 
-<img width="1612" height="86" alt="image" src="https://github.com/user-attachments/assets/78aafddf-fe3d-4417-84fd-bba1f9b83a4e" />
+![Configuración del dashboard como público](https://github.com/user-attachments/assets/78aafddf-fe3d-4417-84fd-bba1f9b83a4e)
 
 ## 5. Métricas y visualizaciones configuradas
 
@@ -85,7 +85,7 @@ histogram_quantile(
 )
 ```
 
-<img width="1618" height="682" alt="image" src="https://github.com/user-attachments/assets/334b5901-aa59-4fac-9f85-05b5d4962d09" />
+![Dashboard con las cuatro visualizaciones configuradas](https://github.com/user-attachments/assets/334b5901-aa59-4fac-9f85-05b5d4962d09)
 
 ## 6. Generación de tráfico
 
